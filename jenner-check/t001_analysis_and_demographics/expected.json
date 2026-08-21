@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-21T04:15:00Z",
+  "_captured_run_id": "r_39098bb9206f4a9eb4ae9f09955bf6aa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.trans (30 rows, 20 columns).",
+    "NOTE: PROC CONTENTS completed: 30 observations, 20 variables",
+    "NOTE: PROC LOGISTIC data=work.trans",
+    "NOTE: Using Python statsmodels.api.Logit version 0.14.6",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

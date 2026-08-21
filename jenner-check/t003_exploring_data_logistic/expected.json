@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-21T04:30:00Z",
+  "_captured_run_id": "r_286f0ddaebf847f79ed660c6f363be3f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote conditions (30 rows, 13 columns).",
+    "NOTE: PROC LOGISTIC data=conditions",
+    "NOTE: Using Python statsmodels.api.Logit version 0.14.6"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

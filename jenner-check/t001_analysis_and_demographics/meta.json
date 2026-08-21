@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_analysis_and_demographics",
+  "source_file": "Analysis and Demographics.sas",
+  "source_blob_sha": "6655b4c7d2e68765786017b03eff53ce04183d90",
+  "source_commit": "96c9f0fd9ef39a634fbbf5a5cec2ba04b8cc0c5a",
+  "notes": "Demographics/health-outcome analysis over the study's recoded TransPop variables (race_id, gender_id, trans_status, education, hormone, smoking, disease flags). Original script read Clean_data.csv (already committed in this repo) via PROC IMPORT with a hardcoded /home/u49781046/... path; here 30 rows sampled from that same committed CSV (stratified on trans_status Yes/No) are inlined as DATALINES so the bundle is self-contained, since the shipped runner uploads only script text. PROC FREQ/MEANS/LOGISTIC/UNIVARIATE/GLM statements are unchanged from the original; a handful of near-duplicate PROC LOGISTIC blocks (same model shape, different outcome var) were trimmed to keep the bundle readable, keeping representative coverage of the disease outcomes and the age*insurance interaction model."
+}
