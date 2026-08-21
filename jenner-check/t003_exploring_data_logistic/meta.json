@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_exploring_data_logistic",
+  "source_file": "exploring data.sas",
+  "source_blob_sha": "b2567d76e84d38d82e45c3147d6b2616299c0cfa",
+  "source_commit": "96c9f0fd9ef39a634fbbf5a5cec2ba04b8cc0c5a",
+  "notes": "Raw-survey recode (trans_cis/gender_identity/q97_*/q65/q62a/q81_1 -> trans_status/hypertension/cholesterol/hormone/surgery/insurance) plus the PROC LOGISTIC + ODDSRATIO/CLODDS=WALD interaction model section. The original script's PROC IMPORT reads 37938-0005-Data.tsv, a raw survey extract that isn't committed to this repo; 30 mock raw-code rows were built here by mapping this repo's own committed Clean_data.csv (the recoded output of this same script) back onto the raw codes, so the recode logic is exercised against realistic values. PLOTS=ALL was dropped from two PROC LOGISTIC calls (ODS graphics generation pushed the run past the anonymous-tier 30s execution limit); the model statements, CLASS/ref levels, ODDSRATIO/AT() calls and CLODDS=WALD option are unchanged."
+}

@@ -1,0 +1,1069 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.trans
+Observations:  30
+Variables:     20
+
+Variables (in alphabetical order):
+
+  #  Variable         Type    Len  Format  Label
+---  ---------------  ----  -----  ------  -----
+  1  age               Num      8          
+  2  arthritis        Char      8          
+  3  blood_clot       Char      8          
+  4  cancer           Char      8          
+  5  copd             Char      8          
+  6  crohns           Char      8          
+  7  diabetes         Char      8          
+  8  education        Char     30          
+  9  gender_id        Char      8          
+ 10  health_not_good   Num      8          
+ 11  hormone          Char      8          
+ 12  insurance        Char     12          
+ 13  liver_disease    Char      8          
+ 14  osteoporosis     Char      8          
+ 15  pre_diabetes     Char      8          
+ 16  race_id          Char     20          
+ 17  smoking          Char     30          
+ 18  thyroid          Char      8          
+ 19  trans_status     Char      8          
+ 20  ulcer            Char      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Table of race_id by gender_id
+
+Frequency
+Percent
+Col Pct
+
+race_id   |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+Asian     |         1 |         0 |         0 |         0 |         0 |          1
+          |      3.33 |      0.00 |      0.00 |      0.00 |      0.00 |       3.33
+          |     11.11 |      0.00 |      0.00 |      0.00 |      0.00 |           
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+Black/AA  |         0 |         0 |         0 |         0 |         1 |          1
+          |      0.00 |      0.00 |      0.00 |      0.00 |      3.33 |       3.33
+          |      0.00 |      0.00 |      0.00 |      0.00 |     12.50 |           
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+Hispanic/ |         0 |         1 |         0 |         0 |         0 |          1
+          |      0.00 |      3.33 |      0.00 |      0.00 |      0.00 |       3.33
+          |      0.00 |     16.67 |      0.00 |      0.00 |      0.00 |           
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+Multirace |         1 |         0 |         0 |         1 |         0 |          2
+          |      3.33 |      0.00 |      0.00 |      3.33 |      0.00 |       6.67
+          |     11.11 |      0.00 |      0.00 |     25.00 |      0.00 |           
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+White     |         7 |         5 |         3 |         3 |         7 |         25
+          |     23.33 |     16.67 |     10.00 |     10.00 |     23.33 |      83.33
+          |     77.78 |     83.33 |    100.00 |     75.00 |     87.50 |           
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total     |         9 |         6 |         3 |         4 |         8 |         30
+          |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+
+Table of race_id by trans_status
+
+Frequency
+Percent
+Col Pct
+
+race_id   |        No |       Yes |      Total
+----------+-----------+-----------+-----------
+Asian     |         1 |         0 |          1
+          |      3.33 |      0.00 |       3.33
+          |      6.67 |      0.00 |           
+----------+-----------+-----------+-----------
+Black/AA  |         0 |         1 |          1
+          |      0.00 |      3.33 |       3.33
+          |      0.00 |      6.67 |           
+----------+-----------+-----------+-----------
+Hispanic/ |         1 |         0 |          1
+          |      3.33 |      0.00 |       3.33
+          |      6.67 |      0.00 |           
+----------+-----------+-----------+-----------
+Multirace |         1 |         1 |          2
+          |      3.33 |      3.33 |       6.67
+          |      6.67 |      6.67 |           
+----------+-----------+-----------+-----------
+White     |        12 |        13 |         25
+          |     40.00 |     43.33 |      83.33
+          |     80.00 |     86.67 |           
+----------+-----------+-----------+-----------
+Total     |        15 |        15 |         30
+          |     50.00 |     50.00 |     100.00
+
+                                                   The FREQ Procedure
+
+Table of education by gender_id
+
+Frequency
+Percent
+Col Pct
+
+education                     |  Cis Male |  Trans Wo |  Cis Fema |  Non-bina |  Trans Ma |      Total
+------------------------------+-----------+-----------+-----------+-----------+-----------+-----------
+College graduate              |         4 |         3 |         1 |         0 |         0 |          8
+                              |     13.33 |     10.00 |      3.33 |      0.00 |      0.00 |      26.67
+                              |     66.67 |     37.50 |     11.11 |      0.00 |      0.00 |           
+------------------------------+-----------+-----------+-----------+-----------+-----------+-----------
+technical/vocational school   |         0 |         1 |         0 |         1 |         1 |          3
+                              |      0.00 |      3.33 |      0.00 |      3.33 |      3.33 |      10.00
+                              |      0.00 |     12.50 |      0.00 |     33.33 |     25.00 |           
+------------------------------+-----------+-----------+-----------+-----------+-----------+-----------
+Some college                  |         1 |         1 |         3 |         1 |         2 |          8
+                              |      3.33 |      3.33 |     10.00 |      3.33 |      6.67 |      26.67
+                              |     16.67 |     12.50 |     33.33 |     33.33 |     50.00 |           
+------------------------------+-----------+-----------+-----------+-----------+-----------+-----------
+Post graduate work or degree  |         1 |         1 |         3 |         1 |         1 |          7
+                              |      3.33 |      3.33 |     10.00 |      3.33 |      3.33 |      23.33
+                              |     16.67 |     12.50 |     33.33 |     33.33 |     25.00 |           
+------------------------------+-----------+-----------+-----------+-----------+-----------+-----------
+High school degree or diploma |         0 |         2 |         2 |         0 |         0 |          4
+                              |      0.00 |      6.67 |      6.67 |      0.00 |      0.00 |      13.33
+                              |      0.00 |     25.00 |     22.22 |      0.00 |      0.00 |           
+------------------------------+-----------+-----------+-----------+-----------+-----------+-----------
+Total                         |         6 |         8 |         9 |         3 |         4 |         30
+                              |     20.00 |     26.67 |     30.00 |     10.00 |     13.33 |     100.00
+
+
+Table of education by trans_status
+
+Frequency
+Percent
+Col Pct
+
+education                     |        No |       Yes |      Total
+------------------------------+-----------+-----------+-----------
+College graduate              |         5 |         3 |          8
+                              |     16.67 |     10.00 |      26.67
+                              |     33.33 |     20.00 |           
+------------------------------+-----------+-----------+-----------
+technical/vocational school   |         0 |         3 |          3
+                              |      0.00 |     10.00 |      10.00
+                              |      0.00 |     20.00 |           
+------------------------------+-----------+-----------+-----------
+Some college                  |         4 |         4 |          8
+                              |     13.33 |     13.33 |      26.67
+                              |     26.67 |     26.67 |           
+------------------------------+-----------+-----------+-----------
+Post graduate work or degree  |         4 |         3 |          7
+                              |     13.33 |     10.00 |      23.33
+                              |     26.67 |     20.00 |           
+------------------------------+-----------+-----------+-----------
+High school degree or diploma |         2 |         2 |          4
+                              |      6.67 |      6.67 |      13.33
+                              |     13.33 |     13.33 |           
+------------------------------+-----------+-----------+-----------
+Total                         |        15 |        15 |         30
+                              |     50.00 |     50.00 |     100.00
+
+                                                   The FREQ Procedure
+
+Table of hormone by gender_id
+
+Frequency
+Percent
+Col Pct
+
+hormone |  Trans Wo |  Non-bina |  Trans Ma |      Total
+--------+-----------+-----------+-----------+-----------
+Yes     |         5 |         1 |         3 |          9
+        |     33.33 |      6.67 |     20.00 |      60.00
+        |     62.50 |     33.33 |     75.00 |           
+--------+-----------+-----------+-----------+-----------
+No      |         3 |         2 |         1 |          6
+        |     20.00 |     13.33 |      6.67 |      40.00
+        |     37.50 |     66.67 |     25.00 |           
+--------+-----------+-----------+-----------+-----------
+Total   |         8 |         3 |         4 |         15
+        |     53.33 |     20.00 |     26.67 |     100.00
+
+
+Table of hormone by trans_status
+
+Frequency
+Percent
+Col Pct
+
+hormone |       Yes |      Total
+--------+-----------+-----------
+Yes     |         9 |          9
+        |     60.00 |      60.00
+        |     60.00 |           
+--------+-----------+-----------
+No      |         6 |          6
+        |     40.00 |      40.00
+        |     40.00 |           
+--------+-----------+-----------
+Total   |        15 |         15
+        |    100.00 |     100.00
+
+                                                  The MEANS Procedure
+
+ Variable        N        Mean     Std Dev
+ -----------------------------------------
+ age            30       49.30       18.68
+ -----------------------------------------
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : age
+
+                               N
+        gender_id            Obs              N           Mean        Std Dev
+        ---------------------------------------------------------------------
+        Cis Fema               9              9          56.00          16.92
+        Cis Male               6              6          60.17          20.02
+        Non-bina               3              3          27.33           4.73
+        Trans Ma               4              4          45.50          14.11
+        Trans Wo               8              8          43.75          18.20
+        ---------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : age
+
+                                  N
+        trans_status            Obs              N           Mean        Std Dev
+        ------------------------------------------------------------------------
+        No                       15             15          57.67          17.64
+        Yes                      15             15          40.93          16.18
+        ------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Table of smoking by gender_id
+
+Frequency
+Percent
+Col Pct
+
+smoking    |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Every day  |         3 |         0 |         0 |         0 |         2 |          5
+           |     10.00 |      0.00 |      0.00 |      0.00 |      6.67 |      16.67
+           |     33.33 |      0.00 |      0.00 |      0.00 |     25.00 |           
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Non-smoker |         4 |         5 |         2 |         2 |         3 |         16
+           |     13.33 |     16.67 |      6.67 |      6.67 |     10.00 |      53.33
+           |     44.44 |     83.33 |     66.67 |     50.00 |     37.50 |           
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Not at all |         2 |         1 |         1 |         2 |         2 |          8
+           |      6.67 |      3.33 |      3.33 |      6.67 |      6.67 |      26.67
+           |     22.22 |     16.67 |     33.33 |     50.00 |     25.00 |           
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Some Days  |         0 |         0 |         0 |         0 |         1 |          1
+           |      0.00 |      0.00 |      0.00 |      0.00 |      3.33 |       3.33
+           |      0.00 |      0.00 |      0.00 |      0.00 |     12.50 |           
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total      |         9 |         6 |         3 |         4 |         8 |         30
+           |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+
+Table of smoking by trans_status
+
+Frequency
+Percent
+Col Pct
+
+smoking    |        No |       Yes |      Total
+-----------+-----------+-----------+-----------
+Every day  |         3 |         2 |          5
+           |     10.00 |      6.67 |      16.67
+           |     20.00 |     13.33 |           
+-----------+-----------+-----------+-----------
+Non-smoker |         9 |         7 |         16
+           |     30.00 |     23.33 |      53.33
+           |     60.00 |     46.67 |           
+-----------+-----------+-----------+-----------
+Not at all |         3 |         5 |          8
+           |     10.00 |     16.67 |      26.67
+           |     20.00 |     33.33 |           
+-----------+-----------+-----------+-----------
+Some Days  |         0 |         1 |          1
+           |      0.00 |      3.33 |       3.33
+           |      0.00 |      6.67 |           
+-----------+-----------+-----------+-----------
+Total      |        15 |        15 |         30
+           |     50.00 |     50.00 |     100.00
+
+
+smoking       Frequency    Percent
+-----------------------------------
+Every day             5     16.67
+Non-smoker           16     53.33
+Not at all            8     26.67
+Some Days             1      3.33
+                                                   The FREQ Procedure
+
+Table of ulcer by trans_status
+
+Frequency
+Percent
+Col Pct
+
+ulcer |        No |       Yes |      Total
+------+-----------+-----------+-----------
+No    |        15 |        14 |         29
+      |     50.00 |     46.67 |      96.67
+      |    100.00 |     93.33 |           
+------+-----------+-----------+-----------
+Yes   |         0 |         1 |          1
+      |      0.00 |      3.33 |       3.33
+      |      0.00 |      6.67 |           
+------+-----------+-----------+-----------
+Total |        15 |        15 |         30
+      |     50.00 |     50.00 |     100.00
+
+
+Table of cancer by trans_status
+
+Frequency
+Percent
+Col Pct
+
+cancer |        No |       Yes |      Total
+-------+-----------+-----------+-----------
+No     |        13 |        14 |         27
+       |     43.33 |     46.67 |      90.00
+       |     86.67 |     93.33 |           
+-------+-----------+-----------+-----------
+Yes    |         2 |         1 |          3
+       |      6.67 |      3.33 |      10.00
+       |     13.33 |      6.67 |           
+-------+-----------+-----------+-----------
+Total  |        15 |        15 |         30
+       |     50.00 |     50.00 |     100.00
+
+
+Table of diabetes by trans_status
+
+Frequency
+Percent
+Col Pct
+
+diabetes |        No |       Yes |      Total
+---------+-----------+-----------+-----------
+No       |        12 |        14 |         26
+         |     40.00 |     46.67 |      86.67
+         |     80.00 |     93.33 |           
+---------+-----------+-----------+-----------
+Yes      |         3 |         1 |          4
+         |     10.00 |      3.33 |      13.33
+         |     20.00 |      6.67 |           
+---------+-----------+-----------+-----------
+Total    |        15 |        15 |         30
+         |     50.00 |     50.00 |     100.00
+
+
+Table of pre_diabetes by trans_status
+
+Frequency
+Percent
+Col Pct
+
+pre_diabetes |        No |       Yes |      Total
+-------------+-----------+-----------+-----------
+No           |        13 |        15 |         28
+             |     43.33 |     50.00 |      93.33
+             |     86.67 |    100.00 |           
+-------------+-----------+-----------+-----------
+Yes          |         2 |         0 |          2
+             |      6.67 |      0.00 |       6.67
+             |     13.33 |      0.00 |           
+-------------+-----------+-----------+-----------
+Total        |        15 |        15 |         30
+             |     50.00 |     50.00 |     100.00
+
+
+Table of arthritis by trans_status
+
+Frequency
+Percent
+Col Pct
+
+arthritis |        No |       Yes |      Total
+----------+-----------+-----------+-----------
+No        |         9 |        11 |         20
+          |     30.00 |     36.67 |      66.67
+          |     60.00 |     73.33 |           
+----------+-----------+-----------+-----------
+Yes       |         6 |         4 |         10
+          |     20.00 |     13.33 |      33.33
+          |     40.00 |     26.67 |           
+----------+-----------+-----------+-----------
+Total     |        15 |        15 |         30
+          |     50.00 |     50.00 |     100.00
+
+
+Table of blood_clot by trans_status
+
+Frequency
+Percent
+Col Pct
+
+blood_clot |        No |       Yes |      Total
+-----------+-----------+-----------+-----------
+No         |        14 |        14 |         28
+           |     46.67 |     46.67 |      93.33
+           |     93.33 |     93.33 |           
+-----------+-----------+-----------+-----------
+Yes        |         1 |         1 |          2
+           |      3.33 |      3.33 |       6.67
+           |      6.67 |      6.67 |           
+-----------+-----------+-----------+-----------
+Total      |        15 |        15 |         30
+           |     50.00 |     50.00 |     100.00
+
+
+Table of ulcer by gender_id
+
+Frequency
+Percent
+Col Pct
+
+ulcer |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+------+-----------+-----------+-----------+-----------+-----------+-----------
+No    |         9 |         6 |         2 |         4 |         8 |         29
+      |     30.00 |     20.00 |      6.67 |     13.33 |     26.67 |      96.67
+      |    100.00 |    100.00 |     66.67 |    100.00 |    100.00 |           
+------+-----------+-----------+-----------+-----------+-----------+-----------
+Yes   |         0 |         0 |         1 |         0 |         0 |          1
+      |      0.00 |      0.00 |      3.33 |      0.00 |      0.00 |       3.33
+      |      0.00 |      0.00 |     33.33 |      0.00 |      0.00 |           
+------+-----------+-----------+-----------+-----------+-----------+-----------
+Total |         9 |         6 |         3 |         4 |         8 |         30
+      |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+
+Table of cancer by gender_id
+
+Frequency
+Percent
+Col Pct
+
+cancer |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+-------+-----------+-----------+-----------+-----------+-----------+-----------
+No     |         8 |         5 |         3 |         4 |         7 |         27
+       |     26.67 |     16.67 |     10.00 |     13.33 |     23.33 |      90.00
+       |     88.89 |     83.33 |    100.00 |    100.00 |     87.50 |           
+-------+-----------+-----------+-----------+-----------+-----------+-----------
+Yes    |         1 |         1 |         0 |         0 |         1 |          3
+       |      3.33 |      3.33 |      0.00 |      0.00 |      3.33 |      10.00
+       |     11.11 |     16.67 |      0.00 |      0.00 |     12.50 |           
+-------+-----------+-----------+-----------+-----------+-----------+-----------
+Total  |         9 |         6 |         3 |         4 |         8 |         30
+       |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+
+Table of diabetes by gender_id
+
+Frequency
+Percent
+Col Pct
+
+diabetes |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+---------+-----------+-----------+-----------+-----------+-----------+-----------
+No       |         8 |         4 |         3 |         4 |         7 |         26
+         |     26.67 |     13.33 |     10.00 |     13.33 |     23.33 |      86.67
+         |     88.89 |     66.67 |    100.00 |    100.00 |     87.50 |           
+---------+-----------+-----------+-----------+-----------+-----------+-----------
+Yes      |         1 |         2 |         0 |         0 |         1 |          4
+         |      3.33 |      6.67 |      0.00 |      0.00 |      3.33 |      13.33
+         |     11.11 |     33.33 |      0.00 |      0.00 |     12.50 |           
+---------+-----------+-----------+-----------+-----------+-----------+-----------
+Total    |         9 |         6 |         3 |         4 |         8 |         30
+         |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+
+Table of pre_diabetes by gender_id
+
+Frequency
+Percent
+Col Pct
+
+pre_diabetes |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+-------------+-----------+-----------+-----------+-----------+-----------+-----------
+No           |         9 |         4 |         3 |         4 |         8 |         28
+             |     30.00 |     13.33 |     10.00 |     13.33 |     26.67 |      93.33
+             |    100.00 |     66.67 |    100.00 |    100.00 |    100.00 |           
+-------------+-----------+-----------+-----------+-----------+-----------+-----------
+Yes          |         0 |         2 |         0 |         0 |         0 |          2
+             |      0.00 |      6.67 |      0.00 |      0.00 |      0.00 |       6.67
+             |      0.00 |     33.33 |      0.00 |      0.00 |      0.00 |           
+-------------+-----------+-----------+-----------+-----------+-----------+-----------
+Total        |         9 |         6 |         3 |         4 |         8 |         30
+             |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+
+Table of arthritis by gender_id
+
+Frequency
+Percent
+Col Pct
+
+arthritis |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+No        |         4 |         5 |         2 |         3 |         6 |         20
+          |     13.33 |     16.67 |      6.67 |     10.00 |     20.00 |      66.67
+          |     44.44 |     83.33 |     66.67 |     75.00 |     75.00 |           
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+Yes       |         5 |         1 |         1 |         1 |         2 |         10
+          |     16.67 |      3.33 |      3.33 |      3.33 |      6.67 |      33.33
+          |     55.56 |     16.67 |     33.33 |     25.00 |     25.00 |           
+----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total     |         9 |         6 |         3 |         4 |         8 |         30
+          |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+
+Table of blood_clot by gender_id
+
+Frequency
+Percent
+Col Pct
+
+blood_clot |  Cis Fema |  Cis Male |  Non-bina |  Trans Ma |  Trans Wo |      Total
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+No         |         9 |         5 |         3 |         4 |         7 |         28
+           |     30.00 |     16.67 |     10.00 |     13.33 |     23.33 |      93.33
+           |    100.00 |     83.33 |    100.00 |    100.00 |     87.50 |           
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Yes        |         0 |         1 |         0 |         0 |         1 |          2
+           |      0.00 |      3.33 |      0.00 |      0.00 |      3.33 |       6.67
+           |      0.00 |     16.67 |      0.00 |      0.00 |     12.50 |           
+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total      |         9 |         6 |         3 |         4 |         8 |         30
+           |     30.00 |     20.00 |     10.00 |     13.33 |     26.67 |     100.00
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TRANS      
+Response Variable          ulcer           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+   Probability modeled is ulcer='Yes'   
+
+Ordered Value  ulcer     Total Frequency
+-------------  --------  ---------------
+            1  No                     29
+            2  Yes                     1
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+trans_status  No                      -1
+              Yes                      1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          14.416
+-2 Log L      8.416
+SC           18.620
+
+                       Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                      1   -1.1369          2.0680           0.3022      0.5825
+age                            1   -0.0325          0.0462           0.4943      0.4820
+trans_status  Yes              1    0.2416          0.8189           0.0871      0.7680
+
+                       Odds Ratio Estimates                       
+
+                                        95% Wald Confidence Limits
+Effect                  Point Estimate                            
+----------------------  --------------  ------------  ------------
+trans_status Yes vs No           1.621         0.065        40.167
+age                              0.968         0.884         1.060
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      89.7  Somers' D     0.793
+Percent Discordant      10.3  Gamma         0.793
+Percent Tied             0.0  Tau-a         0.053
+Pairs                     29  c             0.897
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TRANS      
+Response Variable          cancer          
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+  Probability modeled is cancer='Yes'   
+
+Ordered Value  cancer    Total Frequency
+-------------  --------  ---------------
+            1  No                     27
+            2  Yes                     3
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+trans_status  No                      -1
+              Yes                      1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                21.505                    24.556
+SC                 22.906                    28.760
+-2 Log L           19.505                    18.556
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.9486         2      0.6223
+Score                 0.9098         2      0.6345
+Wald                  0.8404         2      0.6569
+
+                       Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                      1   -3.8485          2.4432           2.4812      0.1152
+age                            1    0.0304          0.0425           0.5114      0.4745
+trans_status  Yes              1   -0.1356          0.7270           0.0348      0.8521
+
+                       Odds Ratio Estimates                       
+
+                                        95% Wald Confidence Limits
+Effect                  Point Estimate                            
+----------------------  --------------  ------------  ------------
+age                              1.031         0.949         1.120
+trans_status Yes vs No           0.763         0.044        13.177
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      65.4  Somers' D     0.358
+Percent Discordant      29.6  Gamma         0.377
+Percent Tied             4.9  Tau-a         0.067
+Pairs                     81  c             0.679
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TRANS      
+Response Variable          diabetes        
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+ Probability modeled is diabetes='Yes'  
+
+Ordered Value  diabetes  Total Frequency
+-------------  --------  ---------------
+            1  No                     26
+            2  Yes                     4
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+trans_status  No                      -1
+              Yes                      1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                25.560                    20.557
+SC                 26.962                    24.761
+-2 Log L           23.560                    14.557
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      9.0031         2      0.0111
+Score                 6.0071         2      0.0496
+Wald                  2.0677         2      0.3556
+
+                       Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                      1  -16.4329         10.9915           2.2352      0.1349
+age                            1    0.2294          0.1607           2.0369      0.1535
+trans_status  Yes              1    0.4256          0.8607           0.2445      0.6209
+
+                       Odds Ratio Estimates                       
+
+                                        95% Wald Confidence Limits
+Effect                  Point Estimate                            
+----------------------  --------------  ------------  ------------
+age                              1.258         0.918         1.724
+trans_status Yes vs No           2.342         0.080        68.370
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      86.5  Somers' D     0.769
+Percent Discordant       9.6  Gamma         0.800
+Percent Tied             3.8  Tau-a         0.184
+Pairs                    104  c             0.885
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TRANS      
+Response Variable          osteoporosis    
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+              Response Profile              
+ Probability modeled is osteoporosis='Yes'  
+
+Ordered Value  osteoporosis  Total Frequency
+-------------  ------------  ---------------
+            1  No                         27
+            2  Yes                         3
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+trans_status  No                      -1
+              Yes                      1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                21.505                    23.128
+SC                 22.906                    25.931
+-2 Log L           19.505                    19.128
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.3768         1      0.5393
+Score                 0.3704         1      0.5428
+Wald                  0.3571         1      0.5501
+
+                       Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                      1   -2.2554          0.6419          12.3444      0.0004
+trans_status  Yes              1   -0.3836          0.6419           0.3571      0.5501
+
+                       Odds Ratio Estimates                       
+
+                                        95% Wald Confidence Limits
+Effect                  Point Estimate                            
+----------------------  --------------  ------------  ------------
+trans_status Yes vs No           0.464         0.037         5.749
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      34.6  Somers' D     0.185
+Percent Discordant      16.0  Gamma         0.366
+Percent Tied            49.4  Tau-a         0.034
+Pairs                     81  c             0.593
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TRANS      
+Response Variable          thyroid         
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+  Probability modeled is thyroid='Yes'  
+
+Ordered Value  thyroid   Total Frequency
+-------------  --------  ---------------
+            1  No                     20
+            2  Yes                    10
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+trans_status  No                      -1
+              Yes                      1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                40.191                    41.588
+SC                 41.592                    44.390
+-2 Log L           38.191                    37.588
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.6030         1      0.4374
+Score                 0.6000         1      0.4386
+Wald                  0.5938         1      0.4409
+
+                       Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                      1   -0.7085          0.3933           3.2457      0.0716
+trans_status  Yes              1    0.3031          0.3933           0.5938      0.4409
+
+                       Odds Ratio Estimates                       
+
+                                        95% Wald Confidence Limits
+Effect                  Point Estimate                            
+----------------------  --------------  ------------  ------------
+trans_status Yes vs No           1.833         0.392         8.566
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      33.0  Somers' D     0.150
+Percent Discordant      18.0  Gamma         0.294
+Percent Tied            49.0  Tau-a         0.069
+Pairs                    200  c             0.575
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.TRANS      
+Response Variable          ulcer           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+   Probability modeled is ulcer='Yes'   
+
+Ordered Value  ulcer     Total Frequency
+-------------  --------  ---------------
+            1  No                     29
+            2  Yes                     1
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+trans_status  No                      -1
+              Yes                      1
+insurance     No                       1
+              Yes                     -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          16.465
+-2 Log L      8.465
+SC           22.070
+
+                            Analysis of Maximum Likelihood Estimates                             
+
+Parameter                               DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                                1   -1.8778               .           0.0000      1.0000
+trans_status            Yes              1   -0.0631               .           0.0000      1.0000
+insurance               No               1    1.1244               .           0.0000      1.0000
+trans_status*insurance  Yes No           1   -1.0184               .           0.0000      1.0000
+
+          Wald Confidence Interval for Parameters           
+
+Parameter               95% Wald CL Lower  95% Wald CL Upper
+----------------------  -----------------  -----------------
+Intercept                               .                  .
+trans_status                            .                  .
+insurance                               .                  .
+trans_status*insurance                  .                  .
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      51.7  Somers' D     0.414
+Percent Discordant      10.3  Gamma         0.667
+Percent Tied            37.9  Tau-a         0.028
+Pairs                     29  c             0.707
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  health_not_good
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        6.461538    Sum Observations          168.000000
+Std Deviation               9.546647    Variance                   91.138462
+Skewness                    1.856250    Kurtosis                    2.405664
+Uncorrected SS           3364.000000    Corrected SS             2278.461538
+Coeff Variation           147.745721    Std Error Mean              1.872251
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      6.461538  Std Deviation   9.546647
+Median    3.000000  Variance       91.138462
+Mode      0.000000  Range          30.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       0.000000
+1%           0.000000
+5%           0.000000
+10%          0.000000
+25% Q1       0.000000
+50% Median   3.000000
+75% Q3       7.000000
+90%         30.000000
+95%         30.000000
+99%         30.000000
+100% Max    30.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+0.000000         1  14.000000        10
+0.000000         3  15.000000        13
+0.000000         4  30.000000         7
+0.000000         6  30.000000        15
+0.000000        14  30.000000        22
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.451213    Pr > |t|    0.0020
+                                    Sign           M       8.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      76.5    Pr >= |S|   <.0001
+
+       The GLM Procedure        
+    Class Level Information     
+
+Class           Levels  Values  
+------------  --------  --------
+trans_status         2  No Yes  
+
+Number of Observations Read        26
+Number of Observations Used        26
+
+                            The GLM Procedure                             
+                   Dependent Variable: health_not_good                    
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       170.51702     85.25851      0.93    0.4088
+Error                  23      2107.94452     91.64976                    
+Corrected Total        25      2278.46154                                 
+
+R-Square  Coeff Var  Root MSE  health_not_good Mean
+--------  ---------  --------  --------------------
+0.074839  148.15958  9.573388              6.461538
+
+Source              DF  Type I SS  Mean Square   F Value    Pr > F
+------------  --------  ---------  -----------  --------  --------
+age                  1   38.08985     38.08985      0.42    0.5255
+trans_status         1  132.42717    132.42717      1.44    0.2416
+
+Source              DF  Type III SS  Mean Square   F Value    Pr > F
+------------  --------  -----------  -----------  --------  --------
+age                  1    125.38882    125.38882      1.37    0.2541
+trans_status         1    132.42717    132.42717      1.44    0.2416
+
+                                      Parameter Estimates                                      
+
+Parameter         Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits          
+----------------  --------  --------------  --------  --------  ---------------------  --------
+Intercept         -2.41114         7.06743     -0.34    0.7361              -17.03123  12.20895
+age                0.13430         0.11482      1.17    0.2541               -0.10322   0.37181
+trans_status Yes   5.32005         4.42581      1.20    0.2416               -3.83544  14.47555
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : health_not_good
+
+                                  N
+        trans_status            Obs              N           Mean        Std Dev        Minimum        Maximum
+        ------------------------------------------------------------------------------------------------------
+        No                       15             15           5.33          10.72           0.00          30.00
+        Yes                      11             11           8.00           7.90           3.00          30.00
+        ------------------------------------------------------------------------------------------------------
+

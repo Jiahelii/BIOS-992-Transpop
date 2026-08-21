@@ -1,0 +1,279 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.CONDITIONS 
+Response Variable          hypertension    
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+              Response Profile              
+ Probability modeled is hypertension='Yes'  
+
+Ordered Value  hypertension  Total Frequency
+-------------  ------------  ---------------
+            1  No                         23
+            2  Yes                         7
+
+       Class Level Information       
+
+                     Design Variables
+Class      Value                     
+---------  --------  ----------------
+trans_cis  1                        1
+           2                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                34.596                    30.866
+SC                 35.998                    33.669
+-2 Log L           32.596                    26.866
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      5.7301         1      0.0167
+Score                 5.9627         1      0.0146
+Wald                  5.0523         1      0.0246
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1   -1.0986          0.4888           5.0523      0.0246
+trans_cis  1                1   -1.0986          0.4888           5.0523      0.0246
+
+                    Odds Ratio Estimates                    
+
+                                  95% Wald Confidence Limits
+Effect            Point Estimate                            
+----------------  --------------  ------------  ------------
+trans_cis 1 vs 2           0.111         0.016         0.755
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      55.9  Somers' D     0.497
+Percent Discordant       6.2  Gamma         0.800
+Percent Tied            37.9  Tau-a         0.184
+Pairs                    161  c             0.748
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.CONDITIONS 
+Response Variable          cholesterol     
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+             Response Profile              
+ Probability modeled is cholesterol='Yes'  
+
+Ordered Value  cholesterol  Total Frequency
+-------------  -----------  ---------------
+            1  No                        20
+            2  Yes                       10
+
+       Class Level Information       
+
+                     Design Variables
+Class      Value                     
+---------  --------  ----------------
+trans_cis  1                        1
+           2                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                40.191                    40.929
+SC                 41.592                    43.731
+-2 Log L           38.191                    36.929
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      1.2623         1      0.2612
+Score                 1.2000         1      0.2733
+Wald                  1.1544         1      0.2826
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1   -0.8959          0.4564           3.8525      0.0497
+trans_cis  1                1    0.4904          0.4564           1.1544      0.2826
+
+                    Odds Ratio Estimates                    
+
+                                  95% Wald Confidence Limits
+Effect            Point Estimate                            
+----------------  --------------  ------------  ------------
+trans_cis 1 vs 2           2.667         0.446        15.959
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      32.0  Somers' D     0.200
+Percent Discordant      12.0  Gamma         0.455
+Percent Tied            56.0  Tau-a         0.092
+Pairs                    200  c             0.600
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.CONDITIONS 
+Response Variable          hypertension    
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+              Response Profile              
+ Probability modeled is hypertension='Yes'  
+
+Ordered Value  hypertension  Total Frequency
+-------------  ------------  ---------------
+            1  No                         18
+            2  Yes                         2
+
+           Class Level Information           
+
+                            Design Variables
+Class            Value                       
+---------------  --------  --------  --------
+gender_identity  3               -1        -1
+                 4                1         0
+                 5                0         1
+surgery          No               1          
+                 Yes             -1          
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          22.437
+-2 Log L     10.437
+SC           28.412
+
+                             Analysis of Maximum Likelihood Estimates                             
+
+Parameter                                DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                                 1   -0.6572               .           0.0000      1.0000
+gender_identity          4                1    1.9243               .           0.0000      1.0000
+gender_identity          5                1   -0.8881               .           0.0000      1.0000
+surgery                  No               1   -1.7874               .           0.0000      1.0000
+gender_identity*surgery  4 No             1   -3.0843               .           0.0000      1.0000
+gender_identity*surgery  5 No             1    0.9277               .           0.0000      1.0000
+
+                    Odds Ratio Estimates                     
+
+                                   95% Wald Confidence Limits
+Effect             Point Estimate                            
+-----------------  --------------  ------------  ------------
+surgery No vs Yes           0.167             .             .
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      77.8  Somers' D     0.722
+Percent Discordant       5.6  Gamma         0.867
+Percent Tied            16.7  Tau-a         0.137
+Pairs                     36  c             0.861
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.CONDITIONS 
+Response Variable          hypertension    
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+              Response Profile              
+ Probability modeled is hypertension='Yes'  
+
+Ordered Value  hypertension  Total Frequency
+-------------  ------------  ---------------
+            1  No                         18
+            2  Yes                         2
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+surgery   No                       1
+          Yes                     -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                15.003                    16.352
+SC                 15.999                    18.343
+-2 Log L           13.003                    12.352
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.6514         1      0.4196
+Score                 0.7407         1      0.3894
+Wald                  0.6761         1      0.4109
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1   -2.0127          0.7618           6.9800      0.0082
+surgery    No               1   -0.6264          0.7618           0.6761      0.4109
+
+                    Odds Ratio Estimates                     
+
+                                   95% Wald Confidence Limits
+Effect             Point Estimate                            
+-----------------  --------------  ------------  ------------
+surgery No vs Yes           0.286         0.014         5.660
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      38.9  Somers' D     0.278
+Percent Discordant      11.1  Gamma         0.556
+Percent Tied            50.0  Tau-a         0.053
+Pairs                     36  c             0.639
+

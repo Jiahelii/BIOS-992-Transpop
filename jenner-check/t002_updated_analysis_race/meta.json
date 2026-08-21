@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_updated_analysis_race",
+  "source_file": "Updated Analysis w Race.sas",
+  "source_blob_sha": "9693077e773f802ab5e045fa3f50edfa10b8afeb",
+  "source_commit": "96c9f0fd9ef39a634fbbf5a5cec2ba04b8cc0c5a",
+  "notes": "Race recode (race_id -> race_new/race_dicot) plus PROC FREQ cross-tabs of chronic condition flags by race, stratified by trans status, hormone use, surgery, and provider. Original read Clean_data.csv (already committed here) via PROC IMPORT with a hardcoded /home/u49781046/... path; 30 rows sampled from that same committed CSV, weighted toward trans_status='Yes' to preserve the strata the script filters on, are inlined as DATALINES since the shipped runner uploads only script text. The race-recode DATA step and FREQ TABLES statements are byte-identical in logic to the original; the original repeats the same 16-cell tabulation across race_new/race_dicot x hormone/surgery/provider almost verbatim, so this bundle keeps one representative FREQ block per stratifying variable rather than all 16."
+}
